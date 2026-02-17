@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  /* cursor spotlight (set by App.jsx) */
+  --mx: 50vw;
+  --my: 20vh;
+
+  --bg: #0B0E13;
+  --card: #0F141B;
+  --card2: #121924;
+  --border: #1E2633;
+
+  --ink: #D1D5DB;
+  --muted: #9CA3AF;
+  --dim: #6B7280;
+
+  --snappy: cubic-bezier(.2,.8,.2,1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background:
+    radial-gradient(900px circle at var(--mx) var(--my), rgba(255,255,255,0.06), transparent 60%),
+    radial-gradient(1200px circle at 20% 0%, rgba(255,255,255,0.035), transparent 55%),
+    var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* Vinheta sutil (sombrio, não "deepweb") */
+body::after{
+  content:"";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.65) 100%);
+  mix-blend-mode: multiply;
+}
+
+/* Hover utilitário usado nos brasões */
+.grayscale-hover {
+  filter: grayscale(100%);
+  transition: filter 0.25s var(--snappy);
+}
+.grayscale-hover:hover {
+  filter: grayscale(0%);
+}
+
+/* Overlay do menu lateral */
+.backdrop-blur-overlay{
+  background: rgba(0,0,0,0.50);
+  -webkit-backdrop-filter: blur(0px);
+  backdrop-filter: blur(0px);
+  transition: opacity 500ms cubic-bezier(.22,1,.36,1), -webkit-backdrop-filter 500ms cubic-bezier(.22,1,.36,1), backdrop-filter 500ms cubic-bezier(.22,1,.36,1);
+}
+/* quando o overlay está visível (opacity-100), o blur entra junto */
+.backdrop-blur-overlay.opacity-100{
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+/* Card base: sombrio + reage */
+.e-card{
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  transition:
+    transform 0.18s var(--snappy),
+    box-shadow 0.18s var(--snappy),
+    border-color 0.18s var(--snappy),
+    background 0.18s var(--snappy),
+    filter 0.18s var(--snappy);
+  will-change: transform, box-shadow;
+}
+
+.e-card::before{
+  content:"";
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.18s var(--snappy);
+  background:
+    radial-gradient(700px circle at var(--cx, 50%) var(--cy, 40%),
+      rgba(255,255,255,0.10),
+      transparent 55%);
+}
+
+.e-card:hover{
+  background: var(--card2);
+  border-color: rgba(255,255,255,0.16);
+  transform: translateY(-4px);
+  box-shadow: 0 18px 55px rgba(0,0,0,0.62);
+}
+
+.e-card:hover::before{
+  opacity: 1;
+}
+
+/* Links da sidebar: barra lateral + estados */
+.e-navlink{
+  position: relative;
+  display: block;
+  padding: 12px 14px 12px 16px;
+  border-radius: 12px;
+  color: var(--muted);
+  transition: background 0.18s var(--snappy), color 0.18s var(--snappy);
+}
+
+.e-navlink::before{
+  content:"";
+  position: absolute;
+  left: 8px;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.9);
+  opacity: 0;
+  transform: scaleY(0.6);
+  transition: opacity 0.18s var(--snappy), transform 0.18s var(--snappy);
+}
+
+.e-navlink:hover{
+  background: rgba(255,255,255,0.04);
+  color: #E5E7EB;
+}
+.e-navlink:hover::before{
+  opacity: 0.35;
+  transform: scaleY(1);
+}
+
+.e-navlink.active{
+  background: rgba(255,255,255,0.06);
+  color: #F3F4F6;
+}
+.e-navlink.active::before{
+  opacity: 0.85;
+  transform: scaleY(1);
+}
+
+/* Transição de página */
+.page-enter{
+  animation: pageEnter 0.22s var(--snappy) both;
+}
+@keyframes pageEnter{
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .page-enter{ animation: none; }
+  .e-card, .e-navlink, .grayscale-hover { transition: none; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0E13;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E2633;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2B3648;
+}

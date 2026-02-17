@@ -1,0 +1,84 @@
+╔══════════════════════════════════════════════════════════════╗
+║           EUTANÁSIA WIKI - VERSÃO FINAL                     ║
+╚══════════════════════════════════════════════════════════════╝
+
+🎉 VERSÃO FINALIZADA COM:
+
+   ✅ Título "Eutanásia Wiki" CENTRALIZADO no header
+   ✅ Usa APENAS sua imagem (background.png)
+   ✅ SEM URLs da Unsplash
+   ✅ Fonte Inter (profissional)
+   ✅ Design dark (#0f0f0f)
+   ✅ Menu lateral deslizante com blur gaussiano
+   ✅ Efeito grayscale → colorido nos brasões
+
+═══════════════════════════════════════════════════════════════
+
+🚀 PARA RODAR:
+
+   npm install
+   npm run dev
+
+   Acesse: http://localhost:5173
+
+═══════════════════════════════════════════════════════════════
+
+📁 CERTIFIQUE-SE DE TER SUAS IMAGENS EM:
+
+   public/assets/images/
+   ├── background.png         (hero da home)
+   ├── families/
+   │   ├── chang.png
+   │   ├── ellesfield.png
+   │   ├── rocksfield.png
+   │   ├── grimsley.png
+   │   ├── vasarelli.png
+   │   ├── norcliffe.png
+   │   ├── langsdorf.png
+   │   ├── von_meyer.png
+   │   ├── kingswell.png
+   │   ├── loxley-luxo.png
+   │   ├── rosethorn.png
+   │   └── nakamura.png
+   └── books/
+       ├── livro1.jpg
+       ├── livro2.jpg
+       ├── livro3.jpg
+       ├── livro4.jpg
+       ├── livro5.jpg
+       └── livro6.jpg
+
+═══════════════════════════════════════════════════════════════
+
+✨ O QUE FOI CORRIGIDO:
+
+   1. Título agora está CENTRALIZADO no header
+      (position: absolute + left: 50% + transform)
+
+   2. HomePage usa APENAS background.png
+      (removidas todas as URLs da Unsplash)
+
+   3. Seções laterais agora têm placeholder simples
+      (você pode adicionar imagens depois se quiser)
+
+═══════════════════════════════════════════════════════════════
+
+📦 ESTRUTURA COMPLETA (30 arquivos):
+
+   ├── Header (título centralizado)
+   ├── Sidebar (deslizante com blur)
+   ├── Footer
+   ├── HomePage (apenas sua imagem)
+   ├── FamiliesPage + detalhe
+   ├── CharactersPage + detalhe
+   ├── BooksPage + detalhe
+   └── TimelinePage + detalhe
+
+═══════════════════════════════════════════════════════════════
+
+🎯 ESTÁ PRONTO PARA USO!
+
+   Apenas extraia, rode npm install && npm run dev
+   e o site estará funcionando com suas imagens.
+
+═══════════════════════════════════════════════════════════════
