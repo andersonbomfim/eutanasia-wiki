@@ -1,0 +1,19 @@
+{
+  "routes": [
+    "/",
+    "/register",
+    "/login",
+    "/forgot-password",
+    "/reset-password/:token",
+    "/verify-email",
+    "/account",
+    "/families",
+    "/families/:id",
+    "/characters",
+    "/characters/:id",
+    "/books",
+    "/books/:id",
+    "/timeline",
+    "/timeline/:id"
+  ]
+}

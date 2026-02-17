@@ -1,0 +1,309 @@
+{
+  "documents": [
+    {
+      "type": "family",
+      "id": "chang",
+      "title": "Chang",
+      "text": "Família Sanctus de China, fundada em 1850.",
+      "url": "/families/chang",
+      "image": "/assets/images/families/chang.png"
+    },
+    {
+      "type": "family",
+      "id": "ellesfield",
+      "title": "Ellesfield",
+      "text": "Família Sanctus de Irlanda, fundada em 1269.",
+      "url": "/families/ellesfield",
+      "image": "/assets/images/families/ellesfield.png"
+    },
+    {
+      "type": "family",
+      "id": "rocksfield",
+      "title": "Rocksfield",
+      "text": "Família Sanctus de Estados Unidos, fundada em 1919.",
+      "url": "/families/rocksfield",
+      "image": "/assets/images/families/rocksfield.png"
+    },
+    {
+      "type": "family",
+      "id": "grimsley",
+      "title": "Grimsley",
+      "text": "Família Sanctus de Sérvia, fundada em 1200.",
+      "url": "/families/grimsley",
+      "image": "/assets/images/families/grimsley.png"
+    },
+    {
+      "type": "family",
+      "id": "vasarelli",
+      "title": "Vasarelli",
+      "text": "Família Sanctus de Itália, fundada em 1848.",
+      "url": "/families/vasarelli",
+      "image": "/assets/images/families/vasarelli.png"
+    },
+    {
+      "type": "family",
+      "id": "norcliffe",
+      "title": "Norcliffe",
+      "text": "Família Sanctus de França, fundada em 1351.",
+      "url": "/families/norcliffe",
+      "image": "/assets/images/families/norcliffe.png"
+    },
+    {
+      "type": "family",
+      "id": "langsdorf",
+      "title": "Langsdorf",
+      "text": "Família Sanctus de Alemanha, fundada em 1274.",
+      "url": "/families/langsdorf",
+      "image": "/assets/images/families/langsdorf.png"
+    },
+    {
+      "type": "family",
+      "id": "von_meyer",
+      "title": "Von Meyer",
+      "text": "Família Sanctus de Suíça, fundada em 1517.",
+      "url": "/families/von_meyer",
+      "image": "/assets/images/families/von_meyer.png"
+    },
+    {
+      "type": "family",
+      "id": "kingswell",
+      "title": "Kingswell",
+      "text": "Família Sanctus de Inglaterra, fundada em 1200.",
+      "url": "/families/kingswell",
+      "image": "/assets/images/families/kingswell.png"
+    },
+    {
+      "type": "family",
+      "id": "loxley",
+      "title": "Loxley",
+      "text": "Loxley & Loxley: O Império da Alta Costura e Prostituição de Luxo\n\nNegócio Lícito: O Império da Alta Costura\nLoxley & Loxley é a casa de moda mais prestigiada da França, controlando uma rede de grifes de alto padrão com sede em Paris. Vestem aristocratas, bilionários, chefes de Estado e membros dos Sanctus com peças exclusivas, sob medida, muitas delas únicas. São os principais patrocinadores da Semana de Moda de Paris e Milão, ditando tendências e decidindo o destino de estilistas e modelos. Controlam revistas, desfiles e plataformas de influência global, sendo referência indiscutível em moda, sofisticação e status.\n\nEsquema Secreto: O Mercado Negro da Moda e da Prostituição de Luxo\n\n1. Tráfico de Tecidos Raros e Itens Ilegais\nComercializam peles de animais proibidos, tecidos sagrados de culturas orientais e ornamentos retirados de patrimônios arqueológicos. Utilizam pedras preciosas de origem ilegal em coleções ultraexclusivas vendidas apenas para membros da elite global. Produzem peças únicas para magnatas, usadas como símbolos silenciosos de poder – cada uma ligada a contratos e alianças não-oficiais.\n\n2. Rede Oculta de Modelos e Prostituição de Luxo\nLoxley & Loxley mantém uma agência paralela de modelos e socialites, selecionadas em eventos de moda e contratos manipulados. Muitas são coagidas através de cláusulas abusivas a participarem de eventos privados onde acompanham membros da elite como acompanhantes de luxo. Nas festas mais reservadas dos Sanctus, essas mulheres (e alguns homens) são tratadas como peças decorativas e sexuais, servindo desejos de bilionários e aristocratas. Quem tenta romper contratos ou denunciar o sistema é ameaçado com destruição de reputação, vazamento de escândalos fabricados ou sumiço discreto.\n\n3. Corrupção Política e Trânsito de Influência\nUsam coleções privadas e leilões silenciosos para realizar acordos de milhões entre governos e empresas, disfarçados de \"investimentos culturais\". Algumas peças da Loxley & Loxley já foram vendidas por valores absurdos, simbolizando favores, promessas políticas ou alianças dentro dos Sanctus. Operam com discrição absoluta, mantendo a aparência pública de marca elegante e filantrópica, enquanto agem nos bastidores como uma verdadeira casa de influência.\n\nConclusão: O Verdadeiro Poder da Loxley & Loxley\nLoxley & Loxley não vende roupas, vende acesso. Vende presença. Vende poder. Eles definem quem entra nos salões da elite e quem é deixado do lado de fora. Seu império é silencioso, luxuoso e implacável, como todo domínio real deve ser.",
+      "url": "/families/loxley",
+      "image": "/assets/images/families/loxley-luxo.png"
+    },
+    {
+      "type": "family",
+      "id": "rosethorn",
+      "title": "Rosethorn",
+      "text": "Família Sanctus de Inglaterra, fundada em 1200.",
+      "url": "/families/rosethorn",
+      "image": "/assets/images/families/rosethorn.png"
+    },
+    {
+      "type": "family",
+      "id": "nakamura",
+      "title": "Nakamura",
+      "text": "Família Sanctus de Japão, fundada em 1920.",
+      "url": "/families/nakamura",
+      "image": "/assets/images/families/nakamura.png"
+    },
+    {
+      "type": "character",
+      "id": "pavel",
+      "title": "Pavel Petrovich",
+      "text": "Protagonista central da saga",
+      "url": "/characters/pavel",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "olga",
+      "title": "Olga Kovalenko",
+      "text": "Localizadora aliada de Pavel",
+      "url": "/characters/olga",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "anton",
+      "title": "Anton Sokolov",
+      "text": "Intensificador, amigo de Pavel",
+      "url": "/characters/anton",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "crowley",
+      "title": "Crowley",
+      "text": "Agente da CIA e mentor",
+      "url": "/characters/crowley",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "scott",
+      "title": "Scott Prince",
+      "text": "Campeão Rosethorn",
+      "url": "/characters/scott",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "kenji",
+      "title": "Kenji Nakamura",
+      "text": "Manipulador político",
+      "url": "/characters/kenji",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "richard",
+      "title": "Richard Rocksfield",
+      "text": "Atual Prior dos Sanctus",
+      "url": "/characters/richard",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "george",
+      "title": "George Von Meyer",
+      "text": "Chefe dos Von Meyer",
+      "url": "/characters/george",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "tony",
+      "title": "Tony Vasarelli",
+      "text": "Patrono da Vasarelli Motors",
+      "url": "/characters/tony",
+      "image": null
+    },
+    {
+      "type": "character",
+      "id": "higou",
+      "title": "Hi-Gou Chang",
+      "text": "Patriarca dos Chang",
+      "url": "/characters/higou",
+      "image": null
+    },
+    {
+      "type": "book",
+      "id": 1,
+      "title": "Eutanásia: A Supremacia da Aura",
+      "text": "Ano: 2005",
+      "url": "/books/1",
+      "image": "/assets/images/books/livro1.jpg"
+    },
+    {
+      "type": "book",
+      "id": 2,
+      "title": "Eutanásia: Os Doze Sanctus",
+      "text": "Ano: 2007",
+      "url": "/books/2",
+      "image": "/assets/images/books/livro2.jpg"
+    },
+    {
+      "type": "book",
+      "id": 3,
+      "title": "Eutanásia: O Conselho dos Mortos",
+      "text": "Ano: 2009",
+      "url": "/books/3",
+      "image": "/assets/images/books/livro3.jpg"
+    },
+    {
+      "type": "book",
+      "id": 4,
+      "title": "Eutanásia: O Teatro das Sombras",
+      "text": "Ano: 2011",
+      "url": "/books/4",
+      "image": "/assets/images/books/livro4.jpg"
+    },
+    {
+      "type": "book",
+      "id": 5,
+      "title": "Eutanásia: A Desolação",
+      "text": "Ano: 2013",
+      "url": "/books/5",
+      "image": "/assets/images/books/livro5.jpg"
+    },
+    {
+      "type": "book",
+      "id": 6,
+      "title": "O Julgamento em LoveHill",
+      "text": "Ano: 2015",
+      "url": "/books/6",
+      "image": "/assets/images/books/livro6.jpg"
+    },
+    {
+      "type": "timeline",
+      "id": "1",
+      "title": "1200 — Fundação das Doze Famílias Sanctus",
+      "text": "Fundação das Doze Famílias Sanctus",
+      "url": "/timeline/1",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "2",
+      "title": "1201 — Gouffrey Rosethorn é eleito o 1º Prior",
+      "text": "Gouffrey Rosethorn é eleito o 1º Prior",
+      "url": "/timeline/2",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "3",
+      "title": "1203 — É instituído O Estatuto",
+      "text": "É instituído O Estatuto",
+      "url": "/timeline/3",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "4",
+      "title": "1269 — Os Ellesfield entram nos Sanctus",
+      "text": "Os Ellesfield entram nos Sanctus",
+      "url": "/timeline/4",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "5",
+      "title": "1307 — Ludovich Rosethorn funda o Conclave",
+      "text": "Ludovich Rosethorn funda o Conclave",
+      "url": "/timeline/5",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "6",
+      "title": "1328 — Fundação do país de Lamentia",
+      "text": "Fundação do país de Lamentia",
+      "url": "/timeline/6",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "7",
+      "title": "1448 — Os Vasarelli entram para os Sanctus",
+      "text": "Os Vasarelli entram para os Sanctus",
+      "url": "/timeline/7",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "8",
+      "title": "1850 — Os Chang são integrados aos Sanctus",
+      "text": "Os Chang são integrados aos Sanctus",
+      "url": "/timeline/8",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "9",
+      "title": "1919 — Os Rocksfield substituem os Romanov",
+      "text": "Os Rocksfield substituem os Romanov",
+      "url": "/timeline/9",
+      "image": null
+    },
+    {
+      "type": "timeline",
+      "id": "10",
+      "title": "2001 — Richard Rocksfield se torna Prior",
+      "text": "Richard Rocksfield se torna Prior",
+      "url": "/timeline/10",
+      "image": null
+    }
+  ],
+  "count": 38
+}

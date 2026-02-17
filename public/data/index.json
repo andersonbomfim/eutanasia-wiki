@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "generatedAt": "2026-02-17T23:42:21Z",
+    "source": "src/data/*.js + src/i18n/translations.js + src/App.jsx"
+  },
+  "endpoints": {
+    "index": "/data/index.json",
+    "all": "/data/all.json",
+    "families": "/data/families.json",
+    "characters": "/data/characters.json",
+    "books": "/data/books.json",
+    "timeline": "/data/timeline.json",
+    "routes": "/data/routes.json",
+    "i18n": "/data/i18n.json",
+    "searchIndex": "/data/search-index.json",
+    "perItem": {
+      "families": "/data/families/<id>.json",
+      "characters": "/data/characters/<id>.json",
+      "books": "/data/books/<id>.json",
+      "timeline": "/data/timeline/<id>.json"
+    }
+  },
+  "counts": {
+    "families": 12,
+    "characters": 10,
+    "books": 6,
+    "timeline": 10,
+    "searchDocuments": 38,
+    "routes": 15,
+    "langs": 6
+  }
+}
