@@ -19,6 +19,7 @@ export const DICT = {
       familiesLong: 'Famílias Sanctus',
       characters: 'Personagens',
       books: 'Livros',
+      aura: 'Aura',
       timeline: 'Linha do Tempo',
       account: 'Minha Conta',
 // Auth
@@ -207,6 +208,8 @@ export const DICT = {
         'Principais figuras do universo de Eutanásia. Clique para ver detalhes.',
       booksTitle: 'A Saga Eutanásia',
       booksLead: 'Os volumes da saga, em ordem — com sinopse e detalhes.',
+      auraTitle: 'Aura',
+      auraLead: 'Energia vital humana — arma, vício e sentença.',
       timelineTitle: 'Linha do Tempo',
       timelineLead: 'Eventos centrais do universo — ano por ano.',
 // Auth
@@ -286,6 +289,7 @@ export const DICT = {
       families: 'Famílias',
       characters: 'Personagens',
       books: 'Livros',
+      aura: 'Aura',
       timeline: 'Eventos',
       noResults: 'Nada encontrado.',
     },

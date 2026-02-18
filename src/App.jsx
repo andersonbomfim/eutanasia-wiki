@@ -15,6 +15,8 @@ const BooksPage = lazy(() => import('./pages/BooksPage'));
 const BookDetailPage = lazy(() => import('./pages/BookDetailPage'));
 const TimelinePage = lazy(() => import('./pages/TimelinePage'));
 const TimelineDetailPage = lazy(() => import('./pages/TimelineDetailPage'));
+const AuraPage = lazy(() => import('./pages/AuraPage'));
+const AuraDetailPage = lazy(() => import('./pages/AuraDetailPage'));
 
 const RegisterPage = lazy(() => import('./pages/RegisterPage'));
 const LoginPage = lazy(() => import('./pages/LoginPage'));
@@ -102,6 +104,8 @@ function App() {
               <Route path="/characters/:id" element={<CharacterDetailPage />} />
               <Route path="/books" element={<BooksPage />} />
               <Route path="/books/:id" element={<BookDetailPage />} />
+              <Route path="/aura" element={<AuraPage />} />
+              <Route path="/aura/:kind/:id" element={<AuraDetailPage />} />
               <Route path="/timeline" element={<TimelinePage />} />
               <Route path="/timeline/:id" element={<TimelineDetailPage />} />
             </Routes>

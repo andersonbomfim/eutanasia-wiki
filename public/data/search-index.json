@@ -303,6 +303,126 @@
       "text": "Richard Rocksfield se torna Prior",
       "url": "/timeline/10",
       "image": null
+    },
+    {
+      "type": "page",
+      "id": "aura",
+      "title": "Aura",
+      "text": "Energia vital humana. Despertar após 18 anos. Tipos: Intensificação, Manipulação, Localização, Transformação e Versatilização.",
+      "url": "/aura",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "aura",
+      "title": "Aura",
+      "text": "Energia vital humana — arma, vício e sentença.\n\nA Aura é a energia vital humana. Pouquíssimas famílias conheciam sua existência antes de 1945. Após os experimentos de Meguele em Berlim, o mundo passou a ter “aprimorados”: pessoas capazes de usar Aura. Ela desperta apenas após os 18 anos e o uso excessivo cobra um preço físico real.",
+      "url": "/aura",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "rule:despertar",
+      "title": "Aura — Despertar",
+      "text": "A Aura só desperta após os 18 anos. Antes disso, o indivíduo pode ter sinais, mas não acesso pleno.",
+      "url": "/aura/rule/despertar",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "rule:limite-e-custo",
+      "title": "Aura — Limite e custo",
+      "text": "Uso excessivo causa cansaço extremo, sangramento e pode levar à morte. Aura não é “mana”: é carne.",
+      "url": "/aura/rule/limite-e-custo",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "rule:supremacia-da-aura",
+      "title": "Aura — Supremacia da Aura",
+      "text": "Processo de iniciação que “abre” a Aura de forma consciente. Sem isso, o usuário fica incompleto e instável.",
+      "url": "/aura/rule/supremacia-da-aura",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "category:intensificacao",
+      "title": "Aura — Intensificação",
+      "text": "Força, resistência, reflexos e potência em cima do corpo.\n\nAprimora atributos físicos e a capacidade de suportar dano/estresse. É a forma mais “visível” de Aura em combate direto.",
+      "url": "/aura/category/intensificacao",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "category:manipulacao",
+      "title": "Aura — Manipulação",
+      "text": "Controle fino: influência, condução, deslocamento, precisão.\n\nAtua no controle de elementos/forças/condutas com foco em precisão. É a Aura que vence sem barulho.",
+      "url": "/aura/category/manipulacao",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "category:localizacao",
+      "title": "Aura — Localização",
+      "text": "Percepção, rastreio e leitura de presença/assinatura.\n\nPermite sentir “assinaturas” e mapear alvos/ameaças. É a Aura do caçador e do analista.",
+      "url": "/aura/category/localizacao",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "category:transformacao",
+      "title": "Aura — Transformação",
+      "text": "Alteração de estado: corpo, matéria, função.\n\nMuda propriedades do usuário (ou do que ele afeta) por um período. É poderosa e instável quando forçada.",
+      "url": "/aura/category/transformacao",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "category:versatilizacao",
+      "title": "Aura — Versatilização",
+      "text": "A mais rara: adaptação e combinação de formas.\n\nRaríssima. Capaz de transitar e combinar padrões de Aura com flexibilidade acima do normal. Quem tem, vira alvo.",
+      "url": "/aura/category/versatilizacao",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "institution:sisa",
+      "title": "Aura — S.I.S.A.",
+      "text": "1946\nOrganização internacional criada para regular aprimorados e conter o caos pós-1945.",
+      "url": "/aura/institution/sisa",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "milestone:1945-revelacao-moderna-da-aura",
+      "title": "Aura — Revelação moderna da Aura",
+      "text": "1945\nExperimentos de Meguele em Berlim trazem a Aura para o centro da história contemporânea.",
+      "url": "/aura/milestone/1945-revelacao-moderna-da-aura",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "milestone:1946-criacao-da-sisa",
+      "title": "Aura — Criação da S.I.S.A.",
+      "text": "1946\nNasce o “controle oficial” dos aprimorados — e uma nova guerra, silenciosa.",
+      "url": "/aura/milestone/1946-criacao-da-sisa",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "glossary:aprimorados",
+      "title": "Aura — Aprimorados",
+      "text": "Pessoas capazes de usar Aura.",
+      "url": "/aura/glossary/aprimorados",
+      "image": null
+    },
+    {
+      "type": "aura",
+      "id": "glossary:supremacia-da-aura",
+      "title": "Aura — Supremacia da Aura",
+      "text": "Rito/processo de iniciação que consolida o uso consciente da Aura.",
+      "url": "/aura/glossary/supremacia-da-aura",
+      "image": null
     }
   ],
   "count": 38

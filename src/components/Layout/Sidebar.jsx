@@ -104,6 +104,9 @@ export default function Sidebar({ isOpen, onClose }) {
             <NavLink to="/books" onClick={onClose} className={linkClass}>
               {t('nav.books')}
             </NavLink>
+            <NavLink to="/aura" onClick={onClose} className={linkClass}>
+              {t('nav.aura', 'Aura')}
+            </NavLink>
             <NavLink to="/timeline" onClick={onClose} className={linkClass}>
               {t('nav.timeline')}
             </NavLink>

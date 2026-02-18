@@ -13,7 +13,9 @@
     "/characters/:id",
     "/books",
     "/books/:id",
+    "/aura",
     "/timeline",
-    "/timeline/:id"
+    "/timeline/:id",
+    "/aura/:kind/:id"
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "endpoints": {
+    "aura": "/data/aura.json",
+    "perItem": {
+      "rules": "/data/aura/rules/<id>.json",
+      "categories": "/data/aura/categories/<id>.json",
+      "institutions": "/data/aura/institutions/<id>.json",
+      "milestones": "/data/aura/milestones/<id>.json",
+      "glossary": "/data/aura/glossary/<id>.json"
+    },
+    "index": "/data/aura/index.json"
+  },
+  "counts": {
+    "rules": 3,
+    "categories": 5,
+    "institutions": 1,
+    "milestones": 2,
+    "glossary": 2
+  }
+}

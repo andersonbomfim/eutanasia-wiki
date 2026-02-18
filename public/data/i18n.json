@@ -101,7 +101,8 @@
         "errors.unsupported_provider": "Esse tipo de conta não suporta essa ação.",
         "errors.google_not_configured": "Google não configurado.",
         "errors.age_required": "Confirme idade e 18+ para usar Google.",
-        "errors.email_exists_email_provider": "Esse email já existe com senha. Entre com email/senha."
+        "errors.email_exists_email_provider": "Esse email já existe com senha. Entre com email/senha.",
+        "aura": "Aura"
       },
       "auth": {
         "accept18": "Tenho 18 anos ou mais",
@@ -274,14 +275,23 @@
         "errors.expired_token": "Expired link.",
         "errors.google_not_configured": "Google not configured.",
         "errors.age_required": "Confirm age and 18+ to use Google.",
-        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password."
+        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password.",
+        "auraTitle": "Aura",
+        "auraLead": "Energia vital humana — arma, vício e sentença."
       },
       "search": {
         "families": "Famílias",
         "characters": "Personagens",
         "books": "Livros",
         "timeline": "Eventos",
-        "noResults": "Nada encontrado."
+        "noResults": "Nada encontrado.",
+        "aura": "Aura"
+      },
+      "aura": {
+        "categoriesTitle": "Classificações",
+        "milestonesTitle": "Marcos",
+        "glossaryTitle": "Glossário",
+        "rare": "rara"
       }
     },
     "en": {

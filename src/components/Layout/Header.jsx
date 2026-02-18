@@ -60,6 +60,9 @@ export default function Header({ sidebarOpen = false, onOpenMenu }) {
               <NavLink to="/books" className={navClass}>
                 {t('nav.books')}
               </NavLink>
+              <NavLink to="/aura" className={navClass}>
+                {t('nav.aura', 'Aura')}
+              </NavLink>
               <NavLink to="/timeline" className={navClass}>
                 {t('nav.timeline')}
               </NavLink>

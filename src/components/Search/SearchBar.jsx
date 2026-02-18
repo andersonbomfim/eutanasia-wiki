@@ -4,6 +4,7 @@ import { families } from '../../data/families';
 import { characters } from '../../data/characters';
 import { books } from '../../data/books';
 import { timeline } from '../../data/timeline';
+import auraData from '../../data/aura';
 import { useI18n } from '../../i18n/I18nContext';
 
 function normalize(s) {
@@ -61,6 +62,69 @@ export default function SearchBar({ onNavigate, className = '', fullWidth = fals
         haystack: normalize(`${e.event} ${e.year ?? ''} ${e.id}`),
       });
     }
+
+    // Aura (página única)
+    items.push({
+      kind: 'aura',
+      title: auraData.title || 'Aura',
+      meta: auraData.subtitle || '',
+      path: '/aura',
+      haystack: normalize(
+        `${auraData.title || 'Aura'} ${auraData.subtitle || ''} aprimorados supremacia intensificação manipulação localização transformação versatilização meguele sisa`
+      ),
+    });
+
+    // Aura (itens internos clicáveis)
+    for (const r of auraData.rules || []) {
+      if (!r?.id) continue;
+      items.push({
+        kind: 'aura',
+        title: `Aura: ${r.title}`,
+        meta: 'Regra',
+        path: `/aura/rule/${r.id}`,
+        haystack: normalize(`aura ${r.title} ${r.text || ''} regra`),
+      });
+    }
+    for (const c of auraData.categories || []) {
+      if (!c?.id) continue;
+      items.push({
+        kind: 'aura',
+        title: `Aura: ${c.name}`,
+        meta: 'Classificação',
+        path: `/aura/category/${c.id}`,
+        haystack: normalize(`aura ${c.name} ${c.tagline || ''} ${c.description || ''} classificacao`),
+      });
+    }
+    for (const inst of auraData.institutions || []) {
+      if (!inst?.id) continue;
+      items.push({
+        kind: 'aura',
+        title: `Aura: ${inst.name}`,
+        meta: `Instituição ${inst.year || ''}`.trim(),
+        path: `/aura/institution/${inst.id}`,
+        haystack: normalize(`aura ${inst.name} ${inst.text || ''} instituicao ${inst.year || ''}`),
+      });
+    }
+    for (const m of auraData.milestones || []) {
+      if (!m?.id) continue;
+      items.push({
+        kind: 'aura',
+        title: `Aura: ${m.event}`,
+        meta: `Marco ${m.year || ''}`.trim(),
+        path: `/aura/milestone/${m.id}`,
+        haystack: normalize(`aura ${m.event} ${m.text || ''} marco ${m.year || ''}`),
+      });
+    }
+    for (const g of auraData.glossary || []) {
+      if (!g?.id) continue;
+      items.push({
+        kind: 'aura',
+        title: `Aura: ${g.term}`,
+        meta: 'Glossário',
+        path: `/aura/glossary/${g.id}`,
+        haystack: normalize(`aura ${g.term} ${g.text || ''} glossario`),
+      });
+    }
     return items;
   }, []);
 
@@ -102,6 +166,7 @@ export default function SearchBar({ onNavigate, className = '', fullWidth = fals
     if (kind === 'families') return t('search.families');
     if (kind === 'characters') return t('search.characters');
     if (kind === 'books') return t('search.books');
+    if (kind === 'aura') return t('search.aura', 'Aura');
     return t('search.timeline');
   };
 

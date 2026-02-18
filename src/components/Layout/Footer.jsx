@@ -19,6 +19,7 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-400 text-sm">
               <li><Link to="/characters" className="hover:text-white transition">{t('nav.characters')}</Link></li>
               <li><Link to="/books" className="hover:text-white transition">{t('nav.books')}</Link></li>
+              <li><Link to="/aura" className="hover:text-white transition">{t('nav.aura', 'Aura')}</Link></li>
             </ul>
           </div>
           <div>
