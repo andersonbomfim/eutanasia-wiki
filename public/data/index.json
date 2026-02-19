@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-02-18T01:54:32Z",
+    "generatedAt": "2026-02-18T17:54:48Z",
     "source": "src/data/*.js + src/i18n/translations.js + src/App.jsx"
   },
   "endpoints": {
@@ -24,23 +24,31 @@
       "auraInstitutions": "/data/aura/institutions/<id>.json",
       "auraMilestones": "/data/aura/milestones/<id>.json",
       "auraGlossary": "/data/aura/glossary/<id>.json",
-      "auraIndex": "/data/aura/index.json"
+      "auraIndex": "/data/aura/index.json",
+      "sisa": "/data/sisa/sisa.json",
+      "sisaDepartments": "/data/sisa/departments/<id>.json",
+      "sisaStatute": "/data/sisa/statute/<id>.json",
+      "sisaIndex": "/data/sisa/index.json"
     },
-    "aura": "/data/aura.json"
+    "aura": "/data/aura.json",
+    "sisa": "/data/sisa.json"
   },
   "counts": {
     "families": 12,
     "characters": 10,
     "books": 6,
     "timeline": 10,
-    "searchDocuments": 39,
-    "routes": 17,
+    "searchDocuments": 80,
+    "routes": 19,
     "langs": 6,
     "aura": 1,
     "auraRules": 3,
     "auraCategories": 5,
     "auraInstitutions": 1,
     "auraMilestones": 2,
-    "auraGlossary": 2
+    "auraGlossary": 2,
+    "sisa": 1,
+    "sisaDepartments": 14,
+    "sisaStatute": 12
   }
 }

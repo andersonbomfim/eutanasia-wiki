@@ -48,7 +48,7 @@ export default function Header({ sidebarOpen = false, onOpenMenu }) {
             EUTANÁSIA
           </Link>
 
-          {/* direita: navegação + idioma + auth (desktop) */}
+          {/* direita: navegação + idioma + (auth oculto por enquanto) */}
           <div className="hidden md:flex items-center justify-self-stretch w-full min-w-0 justify-end">
             <nav className="hidden lg:flex items-center gap-4 min-w-0 mr-4">
               <NavLink to="/families" className={navClass}>
@@ -63,6 +63,9 @@ export default function Header({ sidebarOpen = false, onOpenMenu }) {
               <NavLink to="/aura" className={navClass}>
                 {t('nav.aura', 'Aura')}
               </NavLink>
+              <NavLink to="/sisa" className={navClass}>
+                {t('nav.sisa', 'S.I.S.A.')}
+              </NavLink>
               <NavLink to="/timeline" className={navClass}>
                 {t('nav.timeline')}
               </NavLink>
@@ -72,23 +75,12 @@ export default function Header({ sidebarOpen = false, onOpenMenu }) {
               <LanguagePicker />
             </div>
 
+            {/*
+              Auth/UI de conta fica pronto, mas sem botões de cadastro/login por enquanto.
+              Quando você for vender / habilitar backend de usuário, é só reativar esse bloco.
+            */}
             <div className="flex items-center gap-2 shrink-0">
-              {!user ? (
-                <>
-                  <Link
-                    to="/register"
-                    className="px-4 py-2 rounded-xl bg-white text-black font-semibold hover:bg-gray-200 transition whitespace-nowrap"
-                  >
-                    {t('auth.registerBtn')}
-                  </Link>
-                  <Link
-                    to="/login"
-                    className="px-4 py-2 rounded-xl border border-white/20 bg-transparent text-white hover:bg-white/5 transition whitespace-nowrap"
-                  >
-                    {t('auth.loginBtn')}
-                  </Link>
-                </>
-              ) : (
+              {user ? (
                 <Link
                   to="/account"
                   className="flex items-center gap-2 px-3 py-2 rounded-xl border border-white/10 bg-black/20 hover:bg-black/30 transition"
@@ -106,7 +98,7 @@ export default function Header({ sidebarOpen = false, onOpenMenu }) {
                     {t('nav.account')}
                   </span>
                 </Link>
-              )}
+              ) : null}
             </div>
           </div>
         </div>

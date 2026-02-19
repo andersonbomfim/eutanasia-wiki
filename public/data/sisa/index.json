@@ -1,0 +1,14 @@
+{
+  "endpoints": {
+    "sisa": "/data/sisa.json",
+    "perItem": {
+      "departments": "/data/sisa/departments/<id>.json",
+      "statute": "/data/sisa/statute/<id>.json"
+    },
+    "index": "/data/sisa/index.json"
+  },
+  "counts": {
+    "departments": 14,
+    "statute": 12
+  }
+}

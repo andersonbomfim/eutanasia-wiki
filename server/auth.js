@@ -13,10 +13,11 @@ function verifyJwt(token) {
 }
 
 function setAuthCookie(res, token) {
+  const isProd = process.env.NODE_ENV === 'production';
   res.cookie('eut_token', token, {
     httpOnly: true,
     sameSite: 'lax',
-    secure: false, // em produção: true com HTTPS
+    secure: isProd,
     maxAge: 7 * 24 * 60 * 60 * 1000,
     path: '/'
   });
@@ -33,7 +34,7 @@ function requireAuth(req, res, next) {
     const decoded = verifyJwt(token);
     req.user = decoded;
     next();
-  } catch (e) {
+  } catch {
     return res.status(401).json({ error: 'not_authenticated' });
   }
 }

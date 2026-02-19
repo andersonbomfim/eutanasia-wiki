@@ -5,6 +5,7 @@ import { characters } from '../../data/characters';
 import { books } from '../../data/books';
 import { timeline } from '../../data/timeline';
 import auraData from '../../data/aura';
+import sisaData from '../../data/sisa';
 import { useI18n } from '../../i18n/I18nContext';
 
 function normalize(s) {
@@ -125,6 +126,48 @@ export default function SearchBar({ onNavigate, className = '', fullWidth = fals
         haystack: normalize(`aura ${g.term} ${g.text || ''} glossario`),
       });
     }
+
+    // S.I.S.A. (página)
+    items.push({
+      kind: 'sisa',
+      title: sisaData.title || 'S.I.S.A.',
+      meta: sisaData.subtitle || '',
+      path: '/sisa',
+      haystack: normalize(
+        `${sisaData.title || 'S.I.S.A.'} ${sisaData.subtitle || ''} estatuto departamentos tribunal investigacao operacoes sigilo aura`
+      ),
+    });
+
+    // S.I.S.A. (departamentos)
+    for (const d of sisaData.departments || []) {
+      if (!d?.id) continue;
+      items.push({
+        kind: 'sisa',
+        title: `S.I.S.A.: ${d.name}`,
+        meta: 'Departamento',
+        path: `/sisa/department/${d.id}`,
+        haystack: normalize(`sisa ${d.name} ${d.text || ''} departamento`),
+      });
+    }
+
+    // Estatuto (seções)
+    items.push({
+      kind: 'sisa',
+      title: 'Estatuto: Texto completo',
+      meta: 'Estatuto',
+      path: '/sisa/statute/completo',
+      haystack: normalize(`estatuto completo sisa sanctus aura sigilo iniciacao conclave zerneck`),
+    });
+    for (const sec of sisaData.statute?.sections || []) {
+      if (!sec?.id) continue;
+      items.push({
+        kind: 'sisa',
+        title: `Estatuto: ${sec.title}`,
+        meta: 'Estatuto',
+        path: `/sisa/statute/${sec.id}`,
+        haystack: normalize(`estatuto ${sec.title} ${sec.text || ''} sisa sanctus`),
+      });
+    }
     return items;
   }, []);
 
@@ -167,6 +210,7 @@ export default function SearchBar({ onNavigate, className = '', fullWidth = fals
     if (kind === 'characters') return t('search.characters');
     if (kind === 'books') return t('search.books');
     if (kind === 'aura') return t('search.aura', 'Aura');
+    if (kind === 'sisa') return t('search.sisa', 'S.I.S.A.');
     return t('search.timeline');
   };
 

@@ -102,7 +102,8 @@
         "errors.google_not_configured": "Google não configurado.",
         "errors.age_required": "Confirme idade e 18+ para usar Google.",
         "errors.email_exists_email_provider": "Esse email já existe com senha. Entre com email/senha.",
-        "aura": "Aura"
+        "aura": "Aura",
+        "sisa": "S.I.S.A."
       },
       "auth": {
         "accept18": "Tenho 18 anos ou mais",
@@ -277,7 +278,9 @@
         "errors.age_required": "Confirm age and 18+ to use Google.",
         "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password.",
         "auraTitle": "Aura",
-        "auraLead": "Energia vital humana — arma, vício e sentença."
+        "auraLead": "Energia vital humana — arma, vício e sentença.",
+        "sisaTitle": "S.I.S.A.",
+        "sisaLead": "Sociedade Internacional e Sigilo da Aura."
       },
       "search": {
         "families": "Famílias",
@@ -285,7 +288,8 @@
         "books": "Livros",
         "timeline": "Eventos",
         "noResults": "Nada encontrado.",
-        "aura": "Aura"
+        "aura": "Aura",
+        "sisa": "S.I.S.A."
       },
       "aura": {
         "categoriesTitle": "Classificações",
@@ -366,7 +370,8 @@
         "errors.expired_token": "Expired link.",
         "errors.google_not_configured": "Google not configured.",
         "errors.age_required": "Confirm age and 18+ to use Google.",
-        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password."
+        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password.",
+        "sisa": "S.I.S.A."
       },
       "auth": {
         "accept18": "I am 18 or older",
@@ -475,14 +480,17 @@
         "booksTitle": "The Euthanasia Saga",
         "booksLead": "The saga volumes, in order — synopsis and details.",
         "timelineTitle": "Timeline",
-        "timelineLead": "Core events of the universe — year by year."
+        "timelineLead": "Core events of the universe — year by year.",
+        "sisaTitle": "S.I.S.A.",
+        "sisaLead": "International Society and Secrecy of Aura."
       },
       "search": {
         "families": "Families",
         "characters": "Characters",
         "books": "Books",
         "timeline": "Events",
-        "noResults": "No results."
+        "noResults": "No results.",
+        "sisa": "S.I.S.A."
       }
     },
     "es": {
@@ -493,7 +501,8 @@
         "familiesLong": "Familias Sanctus",
         "characters": "Personajes",
         "books": "Libros",
-        "timeline": "Cronología"
+        "timeline": "Cronología",
+        "sisa": "S.I.S.A."
       },
       "auth": {
         "accept18": "Tenho 18 anos ou mais",
@@ -602,14 +611,17 @@
         "booksTitle": "La Saga Eutanásia",
         "booksLead": "Los volúmenes de la saga, en orden — sinopsis y detalles.",
         "timelineTitle": "Cronología",
-        "timelineLead": "Eventos centrales del universo — año por año."
+        "timelineLead": "Eventos centrales del universo — año por año.",
+        "sisaTitle": "S.I.S.A.",
+        "sisaLead": "Sociedad Internacional y Secreto del Aura."
       },
       "search": {
         "families": "Familias",
         "characters": "Personajes",
         "books": "Libros",
         "timeline": "Eventos",
-        "noResults": "Sin resultados."
+        "noResults": "Sin resultados.",
+        "sisa": "S.I.S.A."
       }
     },
     "fr": {
@@ -684,7 +696,8 @@
         "errors.expired_token": "Expired link.",
         "errors.google_not_configured": "Google not configured.",
         "errors.age_required": "Confirm age and 18+ to use Google.",
-        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password."
+        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password.",
+        "sisa": "S.I.S.A."
       },
       "auth": {
         "accept18": "I am 18 or older",
@@ -793,14 +806,17 @@
         "booksTitle": "La Saga Eutanásia",
         "booksLead": "Les volumes de la saga, dans l’ordre — synopsis et détails.",
         "timelineTitle": "Chronologie",
-        "timelineLead": "Événements centraux de l’univers — année par année."
+        "timelineLead": "Événements centraux de l’univers — année par année.",
+        "sisaTitle": "S.I.S.A.",
+        "sisaLead": "Société Internationale et Secret de l’Aura."
       },
       "search": {
         "families": "Familles",
         "characters": "Personnages",
         "books": "Livres",
         "timeline": "Événements",
-        "noResults": "Aucun résultat."
+        "noResults": "Aucun résultat.",
+        "sisa": "S.I.S.A."
       }
     },
     "de": {
@@ -875,7 +891,8 @@
         "errors.expired_token": "Expired link.",
         "errors.google_not_configured": "Google not configured.",
         "errors.age_required": "Confirm age and 18+ to use Google.",
-        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password."
+        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password.",
+        "sisa": "S.I.S.A."
       },
       "auth": {
         "accept18": "I am 18 or older",
@@ -984,14 +1001,17 @@
         "booksTitle": "Die Eutanásia-Saga",
         "booksLead": "Die Bände der Saga, in Reihenfolge — Synopsis und Details.",
         "timelineTitle": "Zeitleiste",
-        "timelineLead": "Kernevents des Universums — Jahr für Jahr."
+        "timelineLead": "Kernevents des Universums — Jahr für Jahr.",
+        "sisaTitle": "S.I.S.A.",
+        "sisaLead": "Internationale Gesellschaft und Geheimhaltung der Aura."
       },
       "search": {
         "families": "Familien",
         "characters": "Charaktere",
         "books": "Bücher",
         "timeline": "Ereignisse",
-        "noResults": "Keine Treffer."
+        "noResults": "Keine Treffer.",
+        "sisa": "S.I.S.A."
       }
     },
     "it": {
@@ -1066,7 +1086,8 @@
         "errors.expired_token": "Expired link.",
         "errors.google_not_configured": "Google not configured.",
         "errors.age_required": "Confirm age and 18+ to use Google.",
-        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password."
+        "errors.email_exists_email_provider": "Email exists with password. Sign in with email/password.",
+        "sisa": "S.I.S.A."
       },
       "auth": {
         "accept18": "I am 18 or older",
@@ -1175,14 +1196,17 @@
         "booksTitle": "La Saga Eutanásia",
         "booksLead": "I volumi della saga, in ordine — sinossi e dettagli.",
         "timelineTitle": "Cronologia",
-        "timelineLead": "Eventi centrali dell’universo — anno per anno."
+        "timelineLead": "Eventi centrali dell’universo — anno per anno.",
+        "sisaTitle": "S.I.S.A.",
+        "sisaLead": "Società Internazionale e Segretezza dell’Aura."
       },
       "search": {
         "families": "Famiglie",
         "characters": "Personaggi",
         "books": "Libri",
         "timeline": "Eventi",
-        "noResults": "Nessun risultato."
+        "noResults": "Nessun risultato.",
+        "sisa": "S.I.S.A."
       }
     }
   }

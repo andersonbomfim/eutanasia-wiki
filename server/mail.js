@@ -18,12 +18,19 @@ function createTransport() {
 async function sendMail({ to, subject, text, html }) {
   const from = process.env.SMTP_FROM || 'Eutanásia Wiki <eutanasiawiki@gmail.com>';
   const transport = createTransport();
+  const isProd = process.env.NODE_ENV === 'production';
 
   if (!transport) {
+    if (isProd) {
+      // Em produção, não silencie e-mails (reset de senha / verificação) sem SMTP configurado.
+      throw new Error('SMTP não configurado em produção.');
+    }
+
+    // DEV: simula no console (sem HTML)
     console.log('\n[EMAIL SIMULADO]');
     console.log('To:', to);
     console.log('Subject:', subject);
-    console.log(text);
+    console.log(text || '');
     console.log('[FIM EMAIL]\n');
     return { simulated: true };
   }

@@ -20,6 +20,7 @@ export default function Footer() {
               <li><Link to="/characters" className="hover:text-white transition">{t('nav.characters')}</Link></li>
               <li><Link to="/books" className="hover:text-white transition">{t('nav.books')}</Link></li>
               <li><Link to="/aura" className="hover:text-white transition">{t('nav.aura', 'Aura')}</Link></li>
+              <li><Link to="/sisa" className="hover:text-white transition">{t('nav.sisa', 'S.I.S.A.')}</Link></li>
             </ul>
           </div>
           <div>

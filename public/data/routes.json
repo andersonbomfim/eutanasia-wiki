@@ -14,8 +14,10 @@
     "/books",
     "/books/:id",
     "/aura",
+    "/aura/:kind/:id",
+    "/sisa",
+    "/sisa/:kind/:id",
     "/timeline",
-    "/timeline/:id",
-    "/aura/:kind/:id"
+    "/timeline/:id"
   ]
 }
